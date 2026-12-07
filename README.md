@@ -88,7 +88,7 @@ python -m src.inventory_editor
 The first three systems are close to each other. The big jump for BM25+typo+expand comes from the four queries that need typo repair or expansion. Please read the limits below before trusting that number.
 
 ## Project structure
-I USED A WEB TOOL TO MAKE THIS FILE GRAPHIC!! 
+
 ```
 PantryFinder/
 ├── README.md
