@@ -1,6 +1,6 @@
 # API Reference
 
-Every function in the project, with its docstring. This file was generated from the code, so it matches the source.
+Every function in the project, with its docstring. I made this file using the source code so it matches perfectly.
 Settings (file paths, field weights, BM25 numbers, stop words) live in `src/config.py`.
 
 ## `src/expand.py`
