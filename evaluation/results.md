@@ -36,14 +36,14 @@ drink                             0.00        0.00        0.00        1.00
 dessert                           0.00        0.00        0.00        1.00
 ```
 
-## How to read this
+## What this Stuff means 
 
 - **P@k** is the share of the top k results that are right. A query with only one right answer (like "almonds") can score at most 0.33 on P@3, so the P@k numbers are low even for good systems.
 - **R@5** is the share of all right answers found in the top 5. Queries with more than 5 right answers (like "baking") cannot reach 1.0.
 - **MAP** is the mean of the average precision over all queries. **nDCG@5** gives extra credit for right answers near the top.
 - Relevance is yes or no. The right answers were written by the project author from the item tags.
 
-## Cautions
+## be careful ⬇︎
 
 - BM25+typo+expand scores much higher mainly because of the four queries that need typo repair or expansion ("cereel", "cinamon", "drink", "dessert"). The synonym map (`src/expand.py`) was written by the author while looking at these same queries, so the score is optimistic. A fair test needs new queries that were not used to build the map.
 - BM25 ranks "Drill Bit Set" above the real drills for the query "drill" (average precision 0.58). TF-IDF and Boolean do not have this problem on this data. BM25 prefers short text, and the bit set has a shorter name.
